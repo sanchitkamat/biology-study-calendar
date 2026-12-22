@@ -10,7 +10,7 @@ const PLAN=[
   ["breeding","Selective breeding",["q-s21-8c","s21 P42 Q8(c)",4],["q-w24-2b","w24 P42 Q2(b)",3]],
   ["speciation","How new species form",["q-s22-5a","s22 P42 Q5(a)",4],["q-w20-3b","w20 P42 Q3(b)",3]],
   ["dna","DNA evidence",["q-s24-2b2","s24 P42 Q2(b)(ii)",3],["q-s22-5d","s22 P42 Q5(d)",4]]],
-  "end":[["traps","Read the traps"],["weak-points","Redo your weak points"]]},
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],["weak-points","Redo your weak points"]]},
 {"ch":14,"t":"Homeostasis","short":"Homeostasis","link":"3WmqDZkaFNv1sYTMYnVRh7","l":[
   ["principles","Negative feedback and set points",["q-w24-10a","w24 P42 Q10(a)",4]],
   ["urea","Urea and the kidney"],["slides","Kidney parts under the microscope"],["ultra","Ultrafiltration",["q-w21-1b","w21 P42 Q1(b)",5]],
@@ -20,7 +20,7 @@ const PLAN=[
   ["glucagon","Glucagon cell signalling",["q-w23-6a1","w23 P42 Q6(a)(i)",4]],
   ["diabetes","Diabetes"],["strips","Test strips and biosensors",["q-w23-6b","w23 P42 Q6(b)",7]],
   ["stomata","Guard cells and stomata",["q-s25-6a","s25 P42 Q6(a)",4],["q-s25-6b","s25 P42 Q6(b)(ii)",2]]],
-  "end":[["traps","Read the traps"],["weak-points","Redo your weak points"]]},
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],["weak-points","Redo your weak points"]]},
 {"ch":15,"t":"Control and coordination","short":"Coordination","link":"U929Aq2WSgVbLPpRhMjccX","l":[
   ["hormones","Hormones and nerves compared",["q-w23-9b","w23 P42 Q9(b)",4]],
   ["neurones","Three types of neurone",["q-w21-9b","w21 P42 Q9(b)",6]],
@@ -32,7 +32,7 @@ const PLAN=[
   ["sarcomere","Striated muscle and the sarcomere"],["contraction","Muscle contraction",["q-w24-8b","w24 P42 Q8(b)",4]],
   ["flytrap","Venus fly trap",["q-w19-7d","w19 P42 Q7(d)",5]],
   ["auxin","Auxin and cell elongation"],["gibberellin","Gibberellin and germination",["q-s21-10b","s21 P42 Q10(b)",6]]],
-  "end":[["traps","Read the traps"],["weak","Redo your weak points"]]},
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],["weak","Redo your weak points"]]},
 {"ch":16,"t":"Inheritance","short":"Inheritance","link":"ShoF9jRAFaczD6zAv7Y511","l":[
   ["chromosomes","Haploid, diploid and homologous pairs",["q29","s23 P42 Q2(a)",2]],
   ["meiosis","Meiosis",["q1","s23 P42 Q2(b)",4]],
@@ -51,7 +51,7 @@ const PLAN=[
   ["lac","The lac operon",["q22","s22 P42 Q7(a)(b)",5]],
   ["tf","Transcription factors",["q48","w19 P42 Q3(d)",2]],
   ["della","Gibberellin and DELLA",["q47","w22 P42 Q6(b)",5]]],
-  "end":[["traps","Read the traps"],["weak","Redo your weak points"]]},
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],["weak","Redo your weak points"]]},
 {"ch":12,"t":"Energy and respiration","short":"Respiration","link":"2WNQusfuwCm3sWJYXckaSm","l":[
   ["energy","Energy and ATP"],
   ["stages","Four stages"],
@@ -66,7 +66,7 @@ const PLAN=[
   ["rq","Respiratory quotient (RQ)",["q-w24v41-3bi","w24 P41 Q3(b)(i)",4]],
   ["respirometer","Respirometers",["q-s20v53-1aii","s20 P53 Q1(a)(ii)",7]],
   ["redox","Redox indicators",["q-w19-10b","w19 P42 Q10(b)",9]]],
-  "end":[["traps","Read the traps"],
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],
   ["weak-points","Redo your weak points"]]},
 {"ch":13,"t":"Photosynthesis","short":"Photosynthesis","link":"QctNBkRWsUMTDXdG6neDco","l":[
   ["overview","The two stages"],
@@ -83,7 +83,7 @@ const PLAN=[
   ["limiting","Limiting factors",["q-s25-8cii","s25 P42 Q8(c)(ii)",4],["q-s24-7ai","s24 P42 Q7(a)(i)",3]],
   ["redox","DCPIP and chloroplast activity",["q-s21-5b","s21 P42 Q5(b)",1]],
   ["aquatic","Pondweed experiments",["q-w24p5-1d","w24 P52 Q1(d)",6]]],
-  "end":[["traps","Read the traps"],
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],
   ["weak-points","Redo your weak points"]]},
 {"ch":18,"t":"Classification, biodiversity and conservation","short":"Biodiversity","link":"TUfoMBsjs7kn6cCPo97AXG","l":[
   ["species","Species and ranks"],
@@ -102,7 +102,7 @@ const PLAN=[
   ["ivf","IVF, embryo transfer and surrogacy",["q-w22-1c","w22 P42 Q1(c)",4]],
   ["alien","Invasive species",["q-s24-9a","s24 P42 Q9(a)",4]],
   ["iucn","IUCN and CITES"]],
-  "end":[["traps","Read the traps"],
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],
   ["weak-points","Redo your weak points"]]},
 {"ch":19,"t":"Genetic technology","short":"Gene technology","link":"93jaX3eiWL3mLVEuZ1th3D","l":[
   ["principles","Principles"],
@@ -122,7 +122,7 @@ const PLAN=[
   ["ethics","Ethics of screening and therapy"],
   ["gm","GM organisms"],
   ["gm-ethics","The GM debate",["q-s21-4bii","s21 P42 Q4(b)(ii)",3]]],
-  "end":[["traps","Read the traps"],
+  "end":[["traps","Read the traps"],["mastery","Take the chapter test"],
   ["weak-points","Redo your weak points"]]},
 {"paper":4,"t":"Full Paper 4 under exam time","short":"Paper 4","p":["s25-42"],"extra":"w24-42"},
 {"paper":5,"t":"Full Paper 5 under exam time","short":"Paper 5","p":["s25-52","w24-52"],"b":[["P2","Planning, analysis and evaluation",582]]}
