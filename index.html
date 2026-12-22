@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Biology study calendar</title>
+<meta name="claude:search" content="A ten-day study calendar for Cambridge A Level Biology 9700, chapters 12 to 19. Pick a day to open its lesson plan, follow links to each lesson and past-paper question, tick work off and log full-paper scores. Forest green with paper-coloured day tiles. Also a revision timetable, study planner or exam schedule.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101d12);--ink:light-dark(#192b1b,#f1eee2);--soft:light-dark(#56624f,#b7c2ab);--line:light-dark(#dcd8c8,#3a5540);--fill:light-dark(#f2efe4,#1e3221);--stage:#192b1b;--paper:#e8e4d6;--hot:light-dark(#a83a33,#f28b80);--btn:#b8443c;--ok:light-dark(#0b7350,#5fe0ae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.no{font-family:"Times New Roman",Times,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}p{margin:0;max-width:66ch}
+.band{padding:clamp(20px,3.5vw,44px) max(4vw,16px)}.in{max-width:1160px;margin:auto}
+.top{background:var(--stage);color:#f1eee2}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:18px}
+.head p{color:#d4cfbf}
+.wk,.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wk{font-size:14px;color:#d4cfbf;margin-bottom:6px}.wk span{padding-left:4px}
+.cal>*{min-height:clamp(104px,13vw,150px);border-radius:8px;padding:10px;font-size:15px}
+.off{border:1px solid #35503a;color:#a9b69f}
+.day{appearance:none;border:0;text-align:left;background:var(--paper);color:#192b1b;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.day .no{font-size:clamp(28px,4.4vw,50px);margin-top:auto}.day .n{font-weight:700;line-height:1.2}
+.day .p{display:block;width:100%;height:6px;border-radius:3px;background:#c9c4b0;margin-top:6px;overflow:hidden}.day .p i{display:block;height:100%;background:#0b7350}
+.day.paper{background:#97bc8a}.day.paper .p{background:#7fa372}
+.day.done{background:#3b6142;color:#fff}.day.done .p i{background:#fff}
+.day[aria-pressed=true]{background:var(--btn);color:#fff}.day[aria-pressed=true] .p{background:#8c302a}.day[aria-pressed=true] .p i{background:#fff}
+.day:hover{filter:brightness(1.06)}
+.d{display:flex;justify-content:space-between;width:100%;font-size:14px;white-space:nowrap}
+:focus-visible{outline:3px solid #5db0ff;outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px}
+.bar label{display:flex;align-items:center;gap:8px}
+input[type=date],input[type=number],button.b,a.b{font:600 16px "Helvetica Neue",Helvetica,Arial,sans-serif;min-height:44px;border-radius:10px;padding:8px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.top input,.top button.b{background:#2f5035;color:#fff;border-color:#5b8062;color-scheme:dark}
+button.b,a.b{cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}a.b.go{background:var(--btn);border-color:var(--btn);color:#fff}
+.plan{display:grid;gap:24px 48px}@media(min-width:900px){.plan{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.side{position:sticky;top:20px;align-self:start}}
+.side{display:grid;gap:14px;align-content:start}.side .when{color:var(--soft)}
+ul{list-style:none;margin:10px 0 0;padding:0}
+li{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--line);padding:6px 0}
+li>label{display:grid;place-items:center;min-height:44px;cursor:pointer}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--ok);margin:0}
+li .x{padding:10px 0;display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between}
+li a{color:var(--hot)}li a.l{font-weight:700;font-size:17px;color:var(--ink);text-underline-offset:3px}
+li .q{display:flex;flex-wrap:wrap;gap:4px 16px}li .q a{padding:2px 0}
+li.ok a.l,li.ok b{color:var(--soft)}li b{font-size:17px}
+.note{background:light-dark(#fae6e2,#4a2320);border-radius:10px;padding:12px 16px}
+.group{margin-top:28px}.group:first-child{margin-top:0}
+.fill{background:var(--fill)}
+.papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:12px 48px;margin-top:16px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--soft)}td a{color:var(--hot);display:inline-block;padding:10px 12px 10px 0}td:first-child{white-space:nowrap}li.solo{grid-template-columns:minmax(0,1fr)}
+td:last-child,th:last-child{text-align:right;padding-right:0}td input{width:72px;text-align:right;padding:8px 10px!important}
+#net{font-size:14px;color:#d4cfbf}
+@media(max-width:700px){.wk,.cal{gap:4px}.cal>*{min-height:92px;padding:6px}.day .n{display:none}.d{font-size:13px}.d b,.off{font-size:13px}.day .no{font-size:28px}.day.paper .no{font-size:25px}.wk span{padding-left:2px;font-size:13px}.d .t{display:none}}
+</style></head><body>
+<div class="band top"><div class="in">
+<div class="head"><h1>Biology study calendar</h1><p id="sum"></p></div>
+<div class="wk" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+<div class="cal" id="cal"></div>
+<div class="bar"><label for="start">Day 1 is <input type="date" id="start"></label><button class="b" id="move">Move unfinished days to start today</button><span id="net" role="status"></span></div>
+</div></div>
+<main class="band"><div class="in plan" id="plan"></div></main>
+<div class="band fill"><div class="in"><h2>Full past papers</h2><p style="margin-top:8px">Papers and mark schemes open on PapaCambridge. Write your score here after marking. If a paper asks about a chapter you have not reached, skip it and come back.</p><div class="papers" id="papers"></div></div></div>
+<script src="plan.js"></script><script src="app.js"></script>
+</body></html>
